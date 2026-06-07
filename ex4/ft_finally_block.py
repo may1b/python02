@@ -9,7 +9,7 @@ def water_plant(plant_name):
 
 
 def test_watering_system():
-    print("=== Garden Watering System ===")
+    print("=== Garden Watering System ===\n")
     print("Testing valid plants...")
     print("Opening watering system")
     try:
@@ -22,7 +22,7 @@ def test_watering_system():
     finally:
         print("Closing watering system")
 
-    print("Testing invalid plants...")
+    print("\nTesting invalid plants...")
     print("Opening watering system")
     try:
         for plant in ("Tomato", "lettuce", "Carrots"):
@@ -33,6 +33,7 @@ def test_watering_system():
         return
     finally:
         print("Closing watering system")
+        print()
 
 
 if __name__ == "__main__":
